@@ -1,0 +1,25 @@
+name: Content improvement
+description: Suggest a correction, checklist update, or documentation improvement.
+title: "[Content]: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs improvement?
+      description: Point to the relevant file or section.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or validation
+      description: Link primary documentation or explain how the change was verified.
+    validations:
+      required: false
