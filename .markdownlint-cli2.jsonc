@@ -1,0 +1,8 @@
+{
+  "config": {
+    // Prose and checklists use long lines; wrapping at 80 chars hurts readability.
+    "MD013": false,
+    // Templates intentionally start with a second-level heading.
+    "MD041": false
+  }
+}

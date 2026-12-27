@@ -16,6 +16,7 @@ The workflow is straightforward: understand the rules, map the attack surface, f
 This is a working notebook, not a scanner or an exploit collection: it collects the checklists, methodology, and report templates I use to keep research authorized, scoped, and reproducible.
 
 ## Coverage
+
 - **Web and APIs:** authentication, authorization, sessions, input handling, and business logic.
 - **EVM and Solidity:** contract architecture, access control, accounting, external calls, and economic assumptions.
 - **Solana:** account constraints, signer and ownership checks, PDA derivation, and CPI boundaries.
@@ -23,6 +24,7 @@ This is a working notebook, not a scanner or an exploit collection: it collects 
 - **Mobile:** local storage, transport security, deep links, WebViews, and authentication.
 
 ## Start here
+
 1. Read [Rules of Engagement](methodology/rules-of-engagement.md).
 2. Follow the [Research Workflow](methodology/research-workflow.md).
 3. Select a [domain checklist](checklists/).
@@ -31,6 +33,7 @@ This is a working notebook, not a scanner or an exploit collection: it collects 
 6. Use the [Reporting Guide](methodology/reporting.md).
 
 ## Repository map
+
 | Path | Purpose |
 | --- | --- |
 | fundamentals/ | Core concepts and vulnerability reasoning |
@@ -60,6 +63,7 @@ Every checklist in this playbook ends in the same place: a short, reproducible r
 The full template adds severity reasoning, preconditions, minimal reproduction steps, redacted evidence, and limitations — so a maintainer can reproduce the issue without guessing.
 
 ## Operating principles
+
 - Written authorization and explicit scope come before testing.
 - Program policy takes precedence over this playbook and tool defaults.
 - Prefer passive discovery and local reproductions where possible.
@@ -70,6 +74,7 @@ The full template adds severity reasoning, preconditions, minimal reproduction s
 - Report through the program's designated channel.
 
 ## Responsible use
+
 This material supports education and security work performed with explicit authorization. It is not permission to test any system. Read the current scope, exclusions, rate limits, safe-harbor terms, and disclosure requirements before engaging with a live target. Some programs prohibit testing on production networks or public testnets. When in doubt, stop and ask.
 
 ## Status and roadmap
@@ -77,4 +82,5 @@ This material supports education and security work performed with explicit autho
 The playbook is actively maintained and grows from real research notes. Planned additions include worked local labs for each checklist, deeper EVM and Solana case studies, and an Arabic edition of the core methodology.
 
 ## Contributions and license
+
 See [CONTRIBUTING.md](CONTRIBUTING.md). Original repository material is released under the [MIT License](LICENSE), unless otherwise noted. Third-party tools, documents, and trademarks remain subject to their owners' terms.

@@ -3,6 +3,7 @@
 A useful report lets the program owner reproduce the issue, understand its impact, and decide how to fix it.
 
 ## Recommended structure
+
 1. **Title:** concise weakness and affected component.
 2. **Summary:** what is wrong and why it matters.
 3. **Affected asset:** exact in-scope URL, contract, program, version, or commit.
@@ -15,6 +16,7 @@ A useful report lets the program owner reproduce the issue, understand its impac
 10. **Remediation direction:** the control or invariant that should be enforced.
 
 ## Quality checks
+
 Reproduce from a clean state. Remove irrelevant steps and speculation. Redact credentials and personal data. Distinguish direct impact from possible downstream impact. Do not claim fund loss, account takeover, or privilege escalation unless demonstrated. Follow the program's severity rubric and disclosure process.
 
 Use the finding report template in the templates directory.

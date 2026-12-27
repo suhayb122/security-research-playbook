@@ -3,9 +3,11 @@
 Threat modeling makes assumptions explicit before testing.
 
 ## Define the system
+
 Record assets (funds, identities, private data, privileged actions, availability), actors (anonymous users, authenticated roles, administrators, operators, validators, external services), entry points (routes, APIs, transactions, callbacks), trust boundaries, and dependencies.
 
 ## Ask boundary questions
+
 - Who may initiate this action?
 - Who verifies authorization, and where?
 - Which values are trusted, derived, or user-controlled?

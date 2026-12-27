@@ -3,12 +3,14 @@
 Use only against explicitly authorized assets and test accounts.
 
 ## Mapping
+
 - [ ] Identify in-scope hosts, applications, API versions, and exclusions.
 - [ ] Map routes, methods, content types, authentication, and user roles.
 - [ ] Identify object identifiers and relationships between users, tenants, and resources.
 - [ ] Record registration, login, recovery, invitations, billing, exports, and administration flows.
 
 ## Authentication and sessions
+
 - [ ] Check account enumeration behavior without high-volume probing.
 - [ ] Review password reset and recovery state transitions.
 - [ ] Check session rotation after login and privilege changes.
@@ -16,6 +18,7 @@ Use only against explicitly authorized assets and test accounts.
 - [ ] Review MFA enrollment, recovery, and step-up authentication.
 
 ## Authorization
+
 - [ ] Test object-level authorization using two accounts you control.
 - [ ] Test function-level authorization across roles.
 - [ ] Check tenant boundaries and ownership changes.
@@ -23,6 +26,7 @@ Use only against explicitly authorized assets and test accounts.
 - [ ] Check whether client-supplied fields affect privileged decisions.
 
 ## Input and business logic
+
 - [ ] Review server-side validation and canonicalization.
 - [ ] Check mass assignment and unexpected writable properties.
 - [ ] Test workflow ordering and duplicate submissions with safe data.
@@ -31,6 +35,7 @@ Use only against explicitly authorized assets and test accounts.
 - [ ] Assess rate limits only within published limits.
 
 ## API-specific
+
 - [ ] Review token audience, scope, expiry, and issuer validation.
 - [ ] Check CORS and content-type handling against the intended client model.
 - [ ] Review GraphQL field and resolver authorization where applicable.
@@ -38,6 +43,7 @@ Use only against explicitly authorized assets and test accounts.
 - [ ] Review versioning and deprecated endpoints.
 
 ## Evidence
+
 - [ ] Use synthetic data and accounts you own.
 - [ ] Capture the minimum request/response pair needed.
 - [ ] Redact cookies, bearer tokens, personal data, and unrelated identifiers.
